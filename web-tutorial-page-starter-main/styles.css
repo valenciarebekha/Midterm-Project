@@ -1,0 +1,163 @@
+/*
+
+CSS rules you may need:
+- font-family
+    - Arial, sans-serif
+- line-height
+- color
+- margin
+- padding
+- background-color
+- border-radius
+- border-left
+- border-bottom
+- margin-top
+- padding-left
+- padding-bottom
+- width
+- height
+- margin-bottom
+- font-size
+
+Pseudo classes you may need:
+- :hover
+- :first-letter
+- :nth-child
+
+*/
+
+/* Write your CSS code here */
+
+h1 {
+    background-color: #3498DB;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 3px;
+    margin: 4px auto;
+    width: 95%;
+    padding: 20px;
+}
+
+h2 {
+    margin-top: 25px;
+    margin-bottom: 19px;
+    margin-left: 19px;
+    margin-right: 17px;
+    /* the size of the borders*/
+    border-bottom: 2px solid #3498DB;
+    border-left: 2px solid #3498DB;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 26px;
+    padding-bottom: 10px;
+    padding-left: 12px;
+    padding-top: 0px;
+}
+
+
+
+img {
+    width: 96%;
+    margin-left: 2%;
+    border-radius: 10px;
+    margin-top: 0px;
+    margin-bottom: 40px;
+    /* centers the image */
+}
+
+table {
+    width: 95%;
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+table th,
+table td {
+    padding-bottom: 14px;
+    padding-top: 14px;
+    padding-left: 10px;
+}
+
+table tr {
+    background-color: #3498DB;
+    color: white;
+}
+
+table th,
+table tr {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-right: 16px;
+    padding-left: 16px;
+    text-align: left;
+    border-bottom: 1px solid black;
+}
+
+table tr:nth-child(2),
+table tr:nth-child(4),
+table tr:nth-child(6) {
+    background-color: rgb(236, 221, 221);
+    color: black;
+}
+
+table tr:nth-child(3),
+table tr:nth-child(5) {
+    background-color: whitesmoke;
+    color: black;
+}
+
+tr:nth-of-type(1n+2):hover {
+    background-color: #E0f7fa;
+}
+
+img[src="code-image.jpg"] {
+    margin-top: 21px;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 20px;
+    font-size: large;
+    /*moves text to the left */
+}
+
+section p:first-letter {
+    color: #3498DB;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+header {
+
+    padding-top: 10px;
+    background-color: #E7F6F8;
+    margin-bottom: 30px;
+}
+
+main {
+    background-color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-top: 5px;
+    /* top margin to make space on header  */
+    border-radius: 3px;
+}
+
+section {
+    background-color: #F9F9F9;
+    margin-top: 29px;
+    margin-bottom: 29px;
+    margin-left: 29px;
+    margin-right: 29px;
+    padding-top: 10px;
+    /* puts space inbetween the top of the h2's and the border */
+    border-radius: 3px;
+}
+
+body {
+    background-color: #E7F6F8;
+}
+
+html {
+    background-color: #E7F6F8;
+}
